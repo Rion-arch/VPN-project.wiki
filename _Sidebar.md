@@ -1,0 +1,1 @@
+This wiki currently has no pages. Know information of us? Create a page!
